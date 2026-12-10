@@ -371,7 +371,11 @@
 
             .skills-list__button {
                 @media screen and (min-width: getBreakPoint(tablet)) {
-                    margin-bottom: 26px;
+                    margin-bottom: 37px;
+                }
+
+                @media screen and (min-width: getBreakPoint(desktop)) {
+                    margin-bottom: 62px;
                 }
             }
         }

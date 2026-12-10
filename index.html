@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="https://img.icons8.com/?size=100&id=31015&format=png&color=000000"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Britlex</title>
+    <title>Britlex - Learn a Foreign Language</title>
     <!--! Спочатку нормалізатор -->
     <!--! завантаження modern-normalize -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
@@ -18,8 +18,8 @@
 
     <!-- <link rel="stylesheet" href="./css/main.min.css"> -->
     
-  <script type="module" crossorigin src="/britlex-team-project/assets/index-05918002.js"></script>
-  <link rel="stylesheet" href="/britlex-team-project/assets/index-9f36c05b.css">
+  <script type="module" crossorigin src="/britlex-project/assets/index-5d033e96.js"></script>
+  <link rel="stylesheet" href="/britlex-project/assets/index-9ed36b52.css">
 </head>
 
 <body>
@@ -37,10 +37,10 @@
                 <li class="nav-list__item"><a class="nav-list__link" href="#contact">Contacts</a></li>
             </ul>
         </nav>
-        <button class="header__button">Let’s Talk</button>
+        <button class="header__button" type="button" data-modal-contact>Let’s Talk</button>
         <button class="burger-menu__open" data-burger-open>
             <svg width="34px" height="19px">
-                <use href="/britlex-team-project/img/sprite.svg#icon-burger"></use>
+                <use href="./img/sprite.svg#icon-burger"></use>
             </svg>
         </button>
         <div class="backdrop" data-backdrop></div>
@@ -48,7 +48,7 @@
             <div class="container bcontainer">
                 <button class="burger-menu__close" data-burger-close>
                     <svg width="39px" height="39px">
-                        <use href="/britlex-team-project/img/sprite.svg#burger-close"></use>
+                        <use href="./img/sprite.svg#burger-close"></use>
                     </svg>
                 </button>
 
@@ -62,7 +62,7 @@
                         <li class="bnav-list__item"><a class="nav-list__link" href="#contact">Contacts</a></li>
                     </ul>
                 </nav>
-                <button class="burger-menu__button">Let’s Talk</button>
+                <button class="burger-menu__button" type="button" data-modal-contact>Let’s Talk</button>
             </div>
         </div>
     </div>
@@ -76,15 +76,15 @@
                 Any<br class="br--m"> Foreign
                 Language</h1>
             <!-- <svg class="hero__svg">
-                <use href="/img/lamp.svg"></use>
+                <use href="./img/lamp.svg"></use>
             </svg> -->
-            <img class="hero__svg" src="/britlex-team-project/img/lamp.svg" alt="lamp">
+            <img class="hero__svg" src="./img/lamp.svg" alt="lamp">
             <p class="hero__description">With our teachers who write a program<br class="br--m"><br class="br--t"><br class="br--d"> for
                 each student, you will be able to make<br class="br--m"> your
                 first sketch after the first lesson.</p>
-            <button class="hero__button">Get started</button>
+            <button class="hero__button" type="button" data-scroll-to="pricing">Get started</button>
         </div>
-        <img class="hero__img" src="/britlex-team-project/img/girl-translator.svg" alt="girl-translator">
+        <img class="hero__img" src="./img/girl-translator.svg" alt="girl-translator">
     </div>
 </section>
     <section id="skills" class="skills">
@@ -92,7 +92,7 @@
         <h2 class="skills__title">Skills</h2>
         <ul class="skills-list">
             <li class="skills-list__item a">
-                <img class="skills-list__img" src="/britlex-team-project/img/document-sharing.svg" alt="document-sharing">
+                <img class="skills-list__img" src="./img/document-sharing.svg" alt="document-sharing">
                 <div class="skills-list__content">
                     <h3 class="skills-list__title">Speaking</h3>
                     <p class="skills-list__description">Improve your English skills<br class="br--t">
@@ -108,37 +108,37 @@
                         courses<br class="br--m br--d"> and<br class="br--mxl"> resources – all<br class="br--t br--txl">
                         designed for<br class="br--mxl"> adult<br class="br--m br--d"> language<br class="br--t br--txl">
                         learners.</p>
-                    <button class="skills-list__button">Learn more</button>
+                    <button class="skills-list__button" type="button" data-skill="Speaking">Learn more</button>
                 </div>
             </li>
             <li class="skills-list__item b">
-                <img class="skills-list__img" src="/britlex-team-project/img/typewriter.svg" alt="typewriter">
+                <img class="skills-list__img" src="./img/typewriter.svg" alt="typewriter">
                 <div class="skills-list__content">
                     <h3 class="skills-list__title">Writing</h3>
                     <p class="skills-list__description">One of the most important<br class="br--mxl br--t"> and<br class="br--txl"> extensive<br class="br--m br--d">
                         areas of<br class="br--mxl br--t"> natural<br class="br--txl"> science, the science<br class="br--mxl br--t"> that<br class="br--m br--d">
                         studies<br class="br--txl"> substances,<br class="br--mxl br--t"> also their composition </p>
-                    <button class="skills-list__button">Learn more</button>
+                    <button class="skills-list__button" type="button" data-skill="Writing">Learn more</button>
                 </div>
             </li>
             <li class="skills-list__item c">
-                <img class="skills-list__img" src="/britlex-team-project/img/reading.svg" alt="reading">
+                <img class="skills-list__img" src="./img/reading.svg" alt="reading">
                 <div class="skills-list__content">
                     <h3 class="skills-list__title">Reading</h3>
                     <p class="skills-list__description">perception and response<br class="br--mxl br--t"> actions<br class="br--m br--txl"> of the user<br class="br--d">
                         resulting<br class="br--mxl br--t"> from the use<br class="br--txl"> and<br class="br--m">/or up<br class="br--mxl br--t">coming use<br class="br--d">
                         of the<br class="br--txl"> product,<br class="br--m br--mxl br--t"> system or service</p>
-                    <button class="skills-list__button">Learn more</button>
+                    <button class="skills-list__button" type="button" data-skill="Reading">Learn more</button>
                 </div>
             </li>
             <li class="skills-list__item d">
-                <img class="skills-list__img" src="/britlex-team-project/img/podcast-audience.svg" alt="podcast-audience">
+                <img class="skills-list__img" src="./img/podcast-audience.svg" alt="podcast-audience">
                 <div class="skills-list__content">
                     <h3 class="skills-list__title">Listening</h3>
                     <p class="skills-list__description">Here you can find activities<br class="br--mxl"> to practise<br class="br--m br--t br--txl br--d">
                         your listening skills.<br class="br--mxl"> Listening will help<br class="br--m br--t"> you<br class="br--txl br--d">
                         to<br class="br--mxl"> improve your understanding </p>
-                    <button class="skills-list__button">Learn more</button>
+                    <button class="skills-list__button" type="button" data-skill="Listening">Learn more</button>
                 </div>
             </li>
         </ul>
@@ -170,7 +170,7 @@
                 </li>
             </ul>
         </div>
-        <img class="about-us__img" src="/britlex-team-project/img/business-competition.svg" alt="business-competition">
+        <img class="about-us__img" src="./img/business-competition.svg" alt="business-competition">
     </div>
 </section>
     <section id="pricing" class="pricing">
@@ -181,7 +181,7 @@
         <ul class="pricing-list">
 
             <li class="pricing-list__item">
-                <img class="pricing-list__img pricing-list__img--self" src="/britlex-team-project/img/online-test.svg"
+                <img class="pricing-list__img pricing-list__img--self" src="./img/online-test.svg"
                     alt="Self-study illustration">
 
                 <h3 class="pricing-list__name">
@@ -193,14 +193,14 @@ classes with qualified EC teachers
 and students from all over the world.
                 </p>
 
-                <p class="pricing-list__price">
+                <button class="pricing-list__price" type="button" data-plan="self">
                     £5.99 <span class="pricing-list__period">per month</span>
-                </p>
+                </button>
             </li>
 
 
             <li class="pricing-list__item">
-                <img class="pricing-list__img pricing-list__img--class" src="/britlex-team-project/img/lesso.svg"
+                <img class="pricing-list__img pricing-list__img--class" src="./img/lesso.svg"
                     alt="Live classes illustration">
 
                 <h3 class="pricing-list__name pricing-list__name--width">
@@ -211,14 +211,14 @@ and students from all over the world.
 expert teachers. Free 7-day trial
                 </p>
 
-                <p class="pricing-list__price">
+                <button class="pricing-list__price" type="button" data-plan="live">
                     £12.99 <span class="pricing-list__period">per month</span>
-                </p>
+                </button>
             </li>
 
 
             <li class="pricing-list__item">
-                <img class="pricing-list__img pricing-list__img--tuition" src="/britlex-team-project/img/webinar.svg"
+                <img class="pricing-list__img pricing-list__img--tuition" src="./img/webinar.svg"
                     alt="Personal tuition illustration">
 
                 <h3 class="pricing-list__name pricing-list__name--widthh">
@@ -230,9 +230,9 @@ tutoring – enjoy our first session
 for only $1
                 </p>
 
-                <p class="pricing-list__price">
+                <button class="pricing-list__price" type="button" data-plan="tuition">
                     £20.99 <span class="pricing-list__period">per month</span>
-                </p>
+                </button>
             </li>
 
         </ul>
@@ -242,7 +242,7 @@ for only $1
     <section id="contact" class="contact">
     <div class="container contact__container">
         <div class="contact__img-wrapper">
-            <img class="contact__img" src="/britlex-team-project/img/paper-plane.svg" alt="Person sending paper plane">
+            <img class="contact__img" src="./img/paper-plane.svg" alt="Person sending paper plane">
         </div>
 
         <div class="contact__content">
@@ -270,18 +270,30 @@ and free resource
         <a href="#" class="logo">Brit<span class="logo--grey">lex</span></a>
         <ul class="footer__links">
             <li class="footer__links-item">
-                <a class="footer__link" href="#">Terms and Conditions</a>
+                <a class="footer__link" href="#contact">Terms and Conditions</a>
             </li>
             <li class="footer__links-item">
-                <a class="footer__link" href="#">Privacy Policy</a>
+                <a class="footer__link" href="#contact">Privacy Policy</a>
             </li>
             <li class="footer__links-item">
-                <a class="footer__link" href="#">Cookie Policy</a>
+                <a class="footer__link" href="#contact">Cookie Policy</a>
             </li>
         </ul>
     </div>
 </section>
 </footer>
+
+<div class="modal" data-modal aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal__close" type="button" aria-label="Close" data-modal-close>&times;</button>
+        <p class="modal__eyebrow" data-modal-eyebrow>Britlex</p>
+        <h2 class="modal__title" id="modal-title" data-modal-title>Choose a course</h2>
+        <p class="modal__text" data-modal-text></p>
+        <ul class="modal__features" data-modal-features></ul>
+        <button class="modal__action" type="button" data-modal-action>Start learning</button>
+    </div>
+</div>
 
    <div class="britlex-loader">
     <svg class="britlex-loader__spinner" viewBox="0 0 100 100">

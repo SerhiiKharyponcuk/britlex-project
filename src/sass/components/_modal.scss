@@ -1,0 +1,121 @@
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+
+    &.is-open {
+        visibility: visible;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    &__backdrop {
+        position: absolute;
+        inset: 0;
+        background: rgba(38, 50, 56, 0.72);
+        backdrop-filter: blur(6px);
+    }
+
+    &__dialog {
+        position: relative;
+        width: min(100%, 520px);
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+        padding: 38px 28px 28px;
+        border-radius: 18px;
+        background: get-var(light__first);
+        box-shadow: 0 24px 80px rgba(38, 50, 56, 0.28);
+        text-align: center;
+        transform: translateY(18px) scale(0.98);
+        transition: transform 0.25s ease;
+    }
+
+    &.is-open &__dialog {
+        transform: translateY(0) scale(1);
+    }
+
+    &__close {
+        position: absolute;
+        top: 12px;
+        right: 14px;
+        width: 38px;
+        height: 38px;
+        border: 0;
+        border-radius: 50%;
+        background: get-var(light__sixth);
+        color: get-var(main__second);
+        font-size: 28px;
+        line-height: 1;
+        cursor: pointer;
+    }
+
+    &__eyebrow {
+        margin-bottom: 8px;
+        color: get-var(light__third);
+        font-size: 13px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+    }
+
+    &__title {
+        margin-bottom: 14px;
+        color: get-var(dark__first);
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    &__text {
+        margin: 0 auto 20px;
+        color: get-var(main__first);
+        line-height: 1.65;
+    }
+
+    &__features {
+        display: grid;
+        gap: 10px;
+        margin-bottom: 24px;
+        padding: 18px;
+        border-radius: 12px;
+        background: get-var(light__sixth);
+        text-align: left;
+
+        li {
+            position: relative;
+            padding-left: 22px;
+            color: get-var(main__second);
+
+            &::before {
+                content: "✓";
+                position: absolute;
+                left: 0;
+                color: get-var(light__third);
+                font-weight: 700;
+            }
+        }
+    }
+
+    &__action {
+        @include button(100%, 52px, 16px, 8px);
+        font-weight: 600;
+    }
+
+    @media screen and (min-width: getBreakPoint(tablet)) {
+        &__dialog {
+            padding: 44px 42px 34px;
+        }
+
+        &__action {
+            width: auto;
+            min-width: 220px;
+            padding: 0 32px;
+        }
+    }
+}

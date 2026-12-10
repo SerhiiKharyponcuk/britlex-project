@@ -54,6 +54,10 @@ function burgerMenu() {
       }
     });
   });
+
+  document.querySelectorAll('[data-burger] [data-scroll-to]').forEach(button => {
+    button.addEventListener('click', closeBurger);
+  });
 }
 
 export default burgerMenu;

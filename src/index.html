@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="https://img.icons8.com/?size=100&id=31015&format=png&color=000000"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Britlex</title>
+    <title>Britlex - Learn a Foreign Language</title>
     <!--! Спочатку нормалізатор -->
     <!--! завантаження modern-normalize -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
@@ -35,6 +35,18 @@
 <footer>
     <load ="partials/07-footer.html" />
 </footer>
+
+<div class="modal" data-modal aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal__close" type="button" aria-label="Close" data-modal-close>&times;</button>
+        <p class="modal__eyebrow" data-modal-eyebrow>Britlex</p>
+        <h2 class="modal__title" id="modal-title" data-modal-title>Choose a course</h2>
+        <p class="modal__text" data-modal-text></p>
+        <ul class="modal__features" data-modal-features></ul>
+        <button class="modal__action" type="button" data-modal-action>Start learning</button>
+    </div>
+</div>
 
    <div class="britlex-loader">
     <svg class="britlex-loader__spinner" viewBox="0 0 100 100">

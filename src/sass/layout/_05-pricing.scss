@@ -355,6 +355,16 @@
 
         background: get-var(light__sixth);
         color: get-var(dark__first);
+        border: 0;
+        cursor: pointer;
+        transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+
+        &:hover,
+        &:focus-visible {
+            background: get-var(light__fourth);
+            box-shadow: 0 8px 24px rgba(38, 50, 56, 0.12);
+            transform: translateY(-3px);
+        }
 
 
         /* ✅ MOBILE-XL */

@@ -1,12 +1,12 @@
 {
-  "name": "britlex-team-project",
+  "name": "britlex-project",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/Antooon32/britlex-team-project.git",
+  "homepage": "https://github.com/SerhiiKharyponcuk/britlex-project",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/britlex-team-project/",
+    "build": "vite build --base=/britlex-project/",
     "preview": "vite preview",
     "deploy": "gh-pages -d dist",
     "predeploy": "npm run build"
